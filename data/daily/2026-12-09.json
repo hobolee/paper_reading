@@ -1,0 +1,633 @@
+{
+  "date": "2026-12-09",
+  "stats": {
+    "fetched": 456,
+    "fetched_by_source": {
+      "arxiv": 300,
+      "nature": 56,
+      "science": 100
+    },
+    "deduped": 456,
+    "deduped_by_source": {
+      "arxiv": 300,
+      "nature": 56,
+      "science": 100
+    },
+    "excluded": 0,
+    "excluded_by_source": {},
+    "keyword_filtered": 262,
+    "keyword_filtered_by_source": {
+      "arxiv": 262
+    },
+    "keyword_optional_included": 132,
+    "keyword_optional_included_by_source": {
+      "nature": 51,
+      "science": 81
+    },
+    "ranked": 194,
+    "ranked_by_source": {
+      "arxiv": 38,
+      "nature": 56,
+      "science": 100
+    },
+    "source_warnings": 0,
+    "feedback_issue_count": 3,
+    "feedback_warnings": 0,
+    "seen_filtered": 130,
+    "selected_by_source": {
+      "arxiv": 4,
+      "nature": 3,
+      "science": 3
+    }
+  },
+  "analysis": {
+    "daily_summary": "今天筛选出 10 篇论文，来源包括Nature、Science、arXiv。以下总结仅基于题录、摘要和关键词命中，建议阅读原文确认关键结论。",
+    "themes": [],
+    "research_ideas": [
+      {
+        "idea": "围绕“ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 llm、language model、language models、agent、agents、rag、ai、diffusion、environment 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 agent、agents、ai agent、ai agents、rag、artificial intelligence、ai、environment 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 large language model、large language models、llm、language model、language models、ai、neural network、environmental、environment 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“OfficeRL: Training Office-Editing Agents via Verified Task Synthesis”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 large language model、llm、language model、agent、agents、ai、ml、environment 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“A universal log for medical AI”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 nature 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      }
+    ],
+    "papers": {
+      "arxiv:2612.12987v1": {
+        "summary": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching。摘要要点：Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible.",
+        "contribution": "摘要中最具体的线索是：Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：llm、language model、language models、agent、agents、rag、ai、diffusion、environment。题名指向“ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching”。摘要中可用的信息是：Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching”展开；摘要线索显示问题可能与 Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 llm、language model、language models、agent、agents、rag、ai、diffusion、environment 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：llm、language model、language models、agent、agents、rag、ai、diffusion、environment。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "arxiv:2612.13520v1": {
+        "summary": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds。摘要要点：Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not seen.",
+        "contribution": "摘要中最具体的线索是：Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not seen. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：agent、agents、ai agent、ai agents、rag、artificial intelligence、ai、environment。题名指向“Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds”。摘要中可用的信息是：Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not seen. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds”展开；摘要线索显示问题可能与 Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not seen. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 agent、agents、ai agent、ai agents、rag、artificial intelligence、ai、environment 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：agent、agents、ai agent、ai agents、rag、artificial intelligence、ai、environment。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "arxiv:2612.13310v1": {
+        "summary": "Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules。摘要要点：Pharmaceuticals that persist in the environment can harm aquatic and terrestrial life and promote antimicrobial resistance.",
+        "contribution": "摘要中最具体的线索是：Pharmaceuticals that persist in the environment can harm aquatic and terrestrial life and promote antimicrobial resistance. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：large language model、large language models、llm、language model、language models、ai、neural network、environmental、environment。题名指向“Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules”。摘要中可用的信息是：Pharmaceuticals that persist in the environment can harm aquatic and terrestrial life and promote antimicrobial resistance. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules”展开；摘要线索显示问题可能与 Pharmaceuticals that persist in the environment can harm aquatic and terrestrial life and promote antimicrobial resistance. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 large language model、large language models、llm、language model、language models、ai、neural network、environmental、environment 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：large language model、large language models、llm、language model、language models、ai、neural network、environmental、environment。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "arxiv:2612.13448v1": {
+        "summary": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis。摘要要点：Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity.",
+        "contribution": "摘要中最具体的线索是：Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：large language model、llm、language model、agent、agents、ai、ml、environment。题名指向“OfficeRL: Training Office-Editing Agents via Verified Task Synthesis”。摘要中可用的信息是：Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“OfficeRL: Training Office-Editing Agents via Verified Task Synthesis”展开；摘要线索显示问题可能与 Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 large language model、llm、language model、agent、agents、ai、ml、environment 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：large language model、llm、language model、agent、agents、ai、ml、environment。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1038/s41586-026-11510-7": {
+        "summary": "A universal log for medical AI。当前元数据没有提供摘要，报告只能基于题名、来源和关键词做粗筛。",
+        "contribution": "题名显示它可能是一篇研究 Article，但 Crossref 未提供摘要；建议直接打开原文查看 abstract、图 1 和结论部分，再判断是否值得深读。",
+        "details": "来源为 Nature，关键词匹配：未命中显式关键词。当前只有题名“A universal log for medical AI”和基础元数据，无法可靠判断方法细节、实验对象和结论强度；需要打开原文补齐 abstract、图表和方法部分。",
+        "detail_sections": {
+          "question": "题名指向“A universal log for medical AI”，但缺少摘要，研究问题只能粗略判断。",
+          "method": "方法信息缺失；需要打开原文确认数据、实验、模型或理论推导。",
+          "strengths": "来源为 Nature，可作为候选主刊/预印本条目先进入人工筛选。",
+          "weaknesses": "缺少摘要会显著降低自动总结质量；这类论文不应只凭本报告判断贡献大小。",
+          "next_step": "先补读 abstract 和图表标题，再决定是否加入精读列表。"
+        },
+        "why_read": "来源为 Nature，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "缺少摘要会显著降低自动总结质量；这类论文不应只凭本报告判断贡献大小。"
+      },
+      "doi:10.1038/s41586-026-11516-1": {
+        "summary": "One-step azetidine synthesis by C(sp3)–H amination of free amines。当前元数据没有提供摘要，报告只能基于题名、来源和关键词做粗筛。",
+        "contribution": "题名显示它可能是一篇研究 Article，但 Crossref 未提供摘要；建议直接打开原文查看 abstract、图 1 和结论部分，再判断是否值得深读。",
+        "details": "来源为 Nature，关键词匹配：未命中显式关键词。当前只有题名“One-step azetidine synthesis by C(sp3)–H amination of free amines”和基础元数据，无法可靠判断方法细节、实验对象和结论强度；需要打开原文补齐 abstract、图表和方法部分。",
+        "detail_sections": {
+          "question": "题名指向“One-step azetidine synthesis by C(sp3)–H amination of free amines”，但缺少摘要，研究问题只能粗略判断。",
+          "method": "方法信息缺失；需要打开原文确认数据、实验、模型或理论推导。",
+          "strengths": "来源为 Nature，可作为候选主刊/预印本条目先进入人工筛选。",
+          "weaknesses": "缺少摘要会显著降低自动总结质量；这类论文不应只凭本报告判断贡献大小。",
+          "next_step": "先补读 abstract 和图表标题，再决定是否加入精读列表。"
+        },
+        "why_read": "来源为 Nature，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "缺少摘要会显著降低自动总结质量；这类论文不应只凭本报告判断贡献大小。"
+      },
+      "doi:10.1126/science.aeh7972": {
+        "summary": "The persistence of memory in health AI。摘要要点：Will data be proprietary or be shared assets in a patient-centered engine for a learning health system?",
+        "contribution": "摘要中最具体的线索是：Will data be proprietary or be shared assets in a patient-centered engine for a learning health system? 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Science，关键词匹配：未命中显式关键词。题名指向“The persistence of memory in health AI”。摘要中可用的信息是：Will data be proprietary or be shared assets in a patient-centered engine for a learning health system? 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“The persistence of memory in health AI”展开；摘要线索显示问题可能与 Will data be proprietary or be shared assets in a patient-centered engine for a learning health system? 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Science，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Science，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1126/science.aek6411": {
+        "summary": "About time: Observation of time reflection at optical frequencies。摘要要点：Time-reflection occurs when a wave is propagating in a medium undergoing a large abrupt change in its properties: the wave splits into a time-refracted wave and a time-reflected wave.",
+        "contribution": "摘要中最具体的线索是：Time-reflection occurs when a wave is propagating in a medium undergoing a large abrupt change in its properties: the wave splits into a time-refracted wave and a time-reflected wave. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Science，关键词匹配：未命中显式关键词。题名指向“About time: Observation of time reflection at optical frequencies”。摘要中可用的信息是：Time-reflection occurs when a wave is propagating in a medium undergoing a large abrupt change in its properties: the wave splits into a time-refracted wave and a time-reflected wave. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“About time: Observation of time reflection at optical frequencies”展开；摘要线索显示问题可能与 Time-reflection occurs when a wave is propagating in a medium undergoing a large abrupt change in its properties: the wave splits into a time-refracted wave and a time-reflected wave. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Science，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Science，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1038/s41586-026-11355-0": {
+        "summary": "Wafer-scale III–V-on-silicon nitride quantum photonic platform。摘要要点：Abstract Simultaneously achieving low optical loss and high nonlinearity and gain are critical for creating a versatile toolbox for photonic integrated circuits 1–3 .",
+        "contribution": "摘要中最具体的线索是：Abstract Simultaneously achieving low optical loss and high nonlinearity and gain are critical for creating a versatile toolbox for photonic integrated circuits 1–3 . 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Nature，关键词匹配：未命中显式关键词。题名指向“Wafer-scale III–V-on-silicon nitride quantum photonic platform”。摘要中可用的信息是：Abstract Simultaneously achieving low optical loss and high nonlinearity and gain are critical for creating a versatile toolbox for photonic integrated circuits 1–3 . 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Wafer-scale III–V-on-silicon nitride quantum photonic platform”展开；摘要线索显示问题可能与 Abstract Simultaneously achieving low optical loss and high nonlinearity and gain are critical for creating a versatile toolbox for photonic integrated circuits 1–3 . 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Nature，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Nature，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1126/science.aem7174": {
+        "summary": "Oxygen tells the tale of Earth’s carbon sinks。摘要要点：New observations suggest more carbon absorption by ocean but less by land",
+        "contribution": "摘要中最具体的线索是：New observations suggest more carbon absorption by ocean but less by land 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Science，关键词匹配：未命中显式关键词。题名指向“Oxygen tells the tale of Earth’s carbon sinks”。摘要中可用的信息是：New observations suggest more carbon absorption by ocean but less by land 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Oxygen tells the tale of Earth’s carbon sinks”展开；摘要线索显示问题可能与 New observations suggest more carbon absorption by ocean but less by land 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Science，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Science，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      }
+    },
+    "llm_used": false,
+    "warnings": [
+      "LLM authentication failed: HTTP 403 Forbidden. Check GitHub Secrets OPENAI_API_KEY, OPENAI_BASE_URL, and OPENAI_MODEL.",
+      "Skipped LLM analysis for 9 paper(s) after authentication failure."
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.12987v1",
+      "source": "arxiv",
+      "title": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching",
+      "authors": [
+        "Taoran Fu",
+        "Ziqian Wang",
+        "Shugong Xu"
+      ],
+      "published": "2026-12-08T11:39:30Z",
+      "updated": "2026-12-08T11:39:30Z",
+      "abstract": "Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible. The result is action myopia: agents walk into irreversible dead ends on tasks that demand lookahead. Diffusion language models owe part of their planning advantage to jointly predicting future tokens, and ForeAct brings this joint prediction into agent training at action granularity, without test-time search. Two objectives act on lightweight heads attached to action-boundary states. Latent Future-Action Prediction forecasts distributions over future action sketches estimated from offline teacher continuations, while Plan-Consistency Regularization keeps successive forecasts consistent as the environment branches. The heads are removed at deployment, leaving the unchanged single-pass ReAct loop. Finetuned separately on $τ^2$-Bench Airline and Retail, AppWorld, and SWE-bench Verified, ForeAct improves macro-average success by 8.6 points over a ReAct agent finetuned on the same demonstrations, 4.3 times the gain of a deployment-matched multi-token-prediction control. On $τ^2$-Bench, dead-end entry falls from 9.7% to 3.4%. The effective lookahead depth, the farthest future action whose information still changes the next decision, rises from 2.1 to 6.5 actions on Airline and from 2.2 to 6.1 on Retail, a roughly threefold gain.",
+      "url": "http://arxiv.org/abs/2612.12987v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12987v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "llm",
+        "language model",
+        "language models",
+        "agent",
+        "agents",
+        "rag",
+        "ai",
+        "diffusion",
+        "environment"
+      ],
+      "score": 81.5,
+      "raw": {}
+    },
+    {
+      "id": "arxiv:2612.13520v1",
+      "source": "arxiv",
+      "title": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds",
+      "authors": [
+        "Ali Saeizadeh",
+        "Pedram Johari",
+        "Tommaso Melodia"
+      ],
+      "published": "2026-12-08T17:09:03Z",
+      "updated": "2026-12-08T17:09:03Z",
+      "abstract": "Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not seen. Wireless network digital twins (DTs) give the agent a risk-free environment to try different approaches and learn from the results. After each experiment, an independent verifier uses measurements from the DT to check whether the agent's proposed fix worked. The verified fixes can become instructions for the agent or examples for updating its model weights. We evaluate this approach in preliminary experiments on MIRAGE, a software-based wireless channel emulator, and xCHEM, a channel emulator connecting physical radios for hardware-in-the-loop (HIL) experiments. In each task, the agent must fix a fault in the network's configuration. A fix passes only if it increases total throughput, preserves fairness, and keeps each user above a minimum data rate. We fine-tune NVIDIA-Nemotron-3-Nano-4B on verified fixes from training tasks in MIRAGE. On 35 test tasks with unseen user placements, the original agent passed 11% and the fine-tuned agent passed 69%. In a separate study, we keep the model unchanged and improve its harness, the prompts and tools around the model, with instructions that another AI agent wrote from past training runs. On 20 test tasks, success rose from 45% to 75%. Finally, we test the fine-tuned model and the improved harness together on physical radios connected through xCHEM. In two matched tests, the combined agent fixed the fault both times, while the original agent ran out of time both times.",
+      "url": "http://arxiv.org/abs/2612.13520v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13520v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.AI",
+        "cs.NI"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "agent",
+        "agents",
+        "ai agent",
+        "ai agents",
+        "rag",
+        "artificial intelligence",
+        "ai",
+        "environment"
+      ],
+      "score": 80.5,
+      "raw": {}
+    },
+    {
+      "id": "arxiv:2612.13310v1",
+      "source": "arxiv",
+      "title": "Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules",
+      "authors": [
+        "Maarten R. Dobbelaere",
+        "Istvan Lengyel",
+        "Christian V. Stevens",
+        "Klaus Kümmerer",
+        "Philippe Schwaller",
+        "Kevin M. Van Geem"
+      ],
+      "published": "2026-12-08T14:54:00Z",
+      "updated": "2026-12-08T14:54:00Z",
+      "abstract": "Pharmaceuticals that persist in the environment can harm aquatic and terrestrial life and promote antimicrobial resistance. Designing them to degrade in the environment requires an estimate of biodegradability before synthesis. However, existing in silico tools are not accurate enough. Here, we show that the chemical knowledge of large language models (LLMs) can be transferred into a graph neural network that predicts ready biodegradability in the closed-bottle test (OECD 301D) from molecular structure alone. The network learns to reproduce LLM-written descriptions of 115,000 molecules and is fine-tuned on closed-bottle data of 623 compounds. In cross-validation, the distilled model ranked compounds as well as an LLM prompted directly, with about a third of its false positives. On unseen scaffolds, it recognized 51% of the readily biodegradable compounds, against 37% for a network trained without the descriptions. Of 50 pharmaceuticals excluded from training, it classified 76% correctly, including 14 of the 15 it predicted readily biodegradable, and 88% of the 16 that passed three reliability checks. Among 2.66 million screened molecules, 1.8% were predicted readily biodegradable, and only 1.3% resembled a training compound. With its reliability checks and a biodegradability atlas, the model can help prioritize candidates for testing in Safe and Sustainable by Design.",
+      "url": "http://arxiv.org/abs/2612.13310v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13310v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.LG"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "large language model",
+        "large language models",
+        "llm",
+        "language model",
+        "language models",
+        "ai",
+        "neural network",
+        "environmental",
+        "environment"
+      ],
+      "score": 80.0,
+      "raw": {}
+    },
+    {
+      "id": "arxiv:2612.13448v1",
+      "source": "arxiv",
+      "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+      "authors": [
+        "Mingxuan Li",
+        "Jingbo Zhou",
+        "Le Zhang",
+        "Dejing Dou",
+        "Hua Wu"
+      ],
+      "published": "2026-12-08T16:15:42Z",
+      "updated": "2026-12-08T16:15:42Z",
+      "abstract": "Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused largely on application-specific tasks such as generating slides and performing spreadsheet calculations. How to systematically train agents through reinforcement learning (RL) to make precise, user-specified edit actions across applications remains underexplored. A central challenge is to translate the intended effects of diverse Office operations into conditions that can be verified reliably in the saved file. We present OfficeRL, to our knowledge the first open RL environment for training Office-editing agents with verifiable rewards across Word, Excel, and PowerPoint. We unify editing tasks across the three applications by encoding the expected effects of Office operations as 675 executable rules over Office Open XML (OOXML) files. Then we use a synthesis pipeline that combines rules to create multi-goal editing tasks for documents retrieved from Common Crawl or generated by LLMs. A deterministic scorer applies the relevant rules and whole-file integrity checks to each submitted document. We train Qwen3.5-9B on these tasks in OfficeRL using group-relative RL (DPPO-TV). The resulting model, OfficeRL-9B, outperforms its base model on four external professional benchmarks (SpreadsheetBench Verified, PPT-Eval, WordEval, and OmegaUse-OfficeVal) and surpasses the larger Qwen3.5-35B-A3B on each benchmark's primary metric. Relative to Qwen3.5-9B, it improves the success rate on PPT-Eval by 20.0 percentage points and the pass rate on SpreadsheetBench Verified by 18.8 points. We openly release all assets at https://github.com/baidu-frontier-research/OfficeRL.",
+      "url": "http://arxiv.org/abs/2612.13448v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13448v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "large language model",
+        "llm",
+        "language model",
+        "agent",
+        "agents",
+        "ai",
+        "ml",
+        "environment"
+      ],
+      "score": 74.0,
+      "raw": {}
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11510-7",
+      "source": "nature",
+      "title": "A universal log for medical AI",
+      "authors": [
+        "Ayush Noori",
+        "Aaron E. Boussina",
+        "Hai Ho Bich",
+        "James Anibal",
+        "Julia Maslinski",
+        "Manuel Burger",
+        "Martin Faltys",
+        "Adam Rodman",
+        "Alan Karthikesalingam",
+        "Alessandro Blasimme",
+        "Annelia Itwaru",
+        "Ben Kaplan",
+        "Bilal A. Mateen",
+        "Christopher A. Longhurst",
+        "Daniel Yang",
+        "Dave deBronkart",
+        "Effy Vayena",
+        "Fedor Sergeev",
+        "Gauden Galea",
+        "Ha Thi Hai Duong",
+        "Harold F. Wolf III",
+        "Jacob Waxman",
+        "Joerg C. Schefold",
+        "Joshua C. Mandel",
+        "Juliana Rotich",
+        "Kenneth D. Mandl",
+        "Lily Poursoltan",
+        "Maryam Mustafa",
+        "Melissa Miles",
+        "Nigam H. Shah",
+        "Noa Dagan",
+        "Pavan Bodanki",
+        "Peter Lee",
+        "Philipp Koralus",
+        "Prathamesh Parchure",
+        "Prem Timsina",
+        "Ran D. Balicer",
+        "Robert Korom",
+        "Scott Mahoney",
+        "Seth Hain",
+        "Tien Yin Wong",
+        "Trevor Mundel",
+        "Vivek Natarajan",
+        "Ankit Sakhuja",
+        "Benjamin S. Glicksberg",
+        "C. Louise Thwaites",
+        "Gunnar Rätsch",
+        "Karandeep Singh",
+        "David A. Clifton",
+        "Isaac S. Kohane",
+        "Marinka Zitnik"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s41586-026-11510-7",
+      "pdf_url": "",
+      "doi": "10.1038/s41586-026-11510-7",
+      "journal": "Nature",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 45.0,
+      "raw": {
+        "publisher": "Springer Science and Business Media LLC",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "reference_count": 0,
+        "resource_url": "https://www.nature.com/articles/s41586-026-11510-7"
+      }
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11516-1",
+      "source": "nature",
+      "title": "One-step azetidine synthesis by C(sp3)–H amination of free amines",
+      "authors": [
+        "Yu-Kun Lin",
+        "Mike Donohoe",
+        "Jin-Quan Yu"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s41586-026-11516-1",
+      "pdf_url": "",
+      "doi": "10.1038/s41586-026-11516-1",
+      "journal": "Nature",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 45.0,
+      "raw": {
+        "publisher": "Springer Science and Business Media LLC",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "reference_count": 0,
+        "resource_url": "https://www.nature.com/articles/s41586-026-11516-1"
+      }
+    },
+    {
+      "id": "doi:10.1126/science.aeh7972",
+      "source": "science",
+      "title": "The persistence of memory in health AI",
+      "authors": [
+        "Kenneth D. Mandl"
+      ],
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "abstract": "Will data be proprietary or be shared assets in a patient-centered engine for a learning health system?",
+      "url": "https://doi.org/10.1126/science.aeh7972",
+      "pdf_url": "",
+      "doi": "10.1126/science.aeh7972",
+      "journal": "Science",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 42.0,
+      "raw": {
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "volume": "394",
+        "issue": "6828",
+        "page": "1064-1066",
+        "reference_count": 15,
+        "resource_url": "https://www.science.org/doi/10.1126/science.aeh7972"
+      }
+    },
+    {
+      "id": "doi:10.1126/science.aek6411",
+      "source": "science",
+      "title": "About time: Observation of time reflection at optical frequencies",
+      "authors": [
+        "Ohad Segal",
+        "Noa Konforty",
+        "Oded Schiller",
+        "Maxwell J. Tolchin",
+        "Tony Yasniger",
+        "Michael Birk",
+        "Alexander Palatnik",
+        "Soham Saha",
+        "Pavel Sidorenko",
+        "Jon-Paul Maria",
+        "Yonatan Plotnik",
+        "Mordechai Segev"
+      ],
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "abstract": "Time-reflection occurs when a wave is propagating in a medium undergoing a large abrupt change in its properties: the wave splits into a time-refracted wave and a time-reflected wave. The time-refracted wave continues along its original course whereas the time-reflected wave is propagating backwards in space with a reversed phase, while both experience frequency shift. These phenomena are fundamental to any wave system, but the most interesting are electromagnetic (EM) waves, specifically at optical frequencies, where they can couple to strong light-matter interactions mediated by electronic transitions. Here, we present the observation of time-reflection at optical frequencies. We induce an order-unity refractive-index change with sub-cycle duration, observe the time-reflection, and study its fundamental properties. These results provide a route for generating photonic time-crystals and exploring exotic phenomena associated with light-matter interaction in time-varying media.",
+      "url": "https://doi.org/10.1126/science.aek6411",
+      "pdf_url": "",
+      "doi": "10.1126/science.aek6411",
+      "journal": "Science",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 42.0,
+      "raw": {
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "reference_count": 44,
+        "resource_url": "https://www.science.org/doi/10.1126/science.aek6411"
+      }
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11355-0",
+      "source": "nature",
+      "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+      "authors": [
+        "Lillian Thiel",
+        "Boqiang Shen",
+        "Jasper R. Venneberg",
+        "Melissa A. Guidry",
+        "Nic Arnaud",
+        "Adam Slater",
+        "Lucas Wang",
+        "Xuefeng Li",
+        "Joshua E. Castro",
+        "Yiming Pang",
+        "Max Meunier",
+        "Sahil D. Patel",
+        "Yang Shen",
+        "Theodore Morin",
+        "Igor Kudelin",
+        "Bowen Song",
+        "Kaustubh Asawa",
+        "John E. Bowers",
+        "Kerry Vahala",
+        "Nergis Mavalvala",
+        "Xinghui Yin",
+        "Steven M. Bowers",
+        "Minh A. Tran",
+        "Tin Komljenovic",
+        "Galan Moody"
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-08",
+      "abstract": "Abstract Simultaneously achieving low optical loss and high nonlinearity and gain are critical for creating a versatile toolbox for photonic integrated circuits 1–3 . As no single known material can provide all desired passive and active optical and optoelectronic characteristics, it is necessary to turn to hybrid or heterogeneous photonic systems 4,5 . Here we demonstrate a wafer-scale III–V-on-silicon nitride (SiN) quantum photonic platform that directly integrates III–V layers with high nonlinearity and gain with foundry-fabricated low-optical-loss SiN circuits. Our heterogeneous integration approach addresses longstanding challenges to realizing wafer-scale fabrication, low interlayer coupling loss, and high nonlinear and gain performance. The SiN layer provides 200–300-nm-thick waveguides with less than 1 dB m −1 loss and a mature passive photonics ecosystem, whereas the III–V materials provide large χ (2) and χ (3) nonlinearities for parametric gain, frequency conversion and quantum light generation. Efficient coupling between the III–V and SiN layers (less than 25-mdB loss) and high-quality III–V resonators ( Q > 10 6 ) are demonstrated, enabling 5–10-times-brighter entanglement sources and efficient nonlinear conversion on SiN. Integrated components—including low-loss beam splitters, waveguide crossers and tunable interferometers—are complemented by III–V lasers and InP photodetectors with amplifiers achieving up to $$9{9}_{-12}^{+1} \\% $$ 9 9 - 12 + 1 % quantum efficiency and 3-GHz bandwidth.",
+      "url": "https://doi.org/10.1038/s41586-026-11355-0",
+      "pdf_url": "",
+      "doi": "10.1038/s41586-026-11355-0",
+      "journal": "Nature",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 40.0,
+      "raw": {
+        "publisher": "Springer Science and Business Media LLC",
+        "volume": "660",
+        "issue": "8143",
+        "page": "78-84",
+        "reference_count": 44,
+        "resource_url": "https://www.nature.com/articles/s41586-026-11355-0"
+      }
+    },
+    {
+      "id": "doi:10.1126/science.aem7174",
+      "source": "science",
+      "title": "Oxygen tells the tale of Earth’s carbon sinks",
+      "authors": [
+        "Roland Séférian",
+        "Laurent Bopp"
+      ],
+      "published": "2026-11-12",
+      "updated": "2026-11-12",
+      "abstract": "New observations suggest more carbon absorption by ocean but less by land",
+      "url": "https://doi.org/10.1126/science.aem7174",
+      "pdf_url": "",
+      "doi": "10.1126/science.aem7174",
+      "journal": "Science",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 40.0,
+      "raw": {
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "volume": "394",
+        "issue": "6825",
+        "page": "719-720",
+        "reference_count": 15,
+        "resource_url": "https://www.science.org/doi/10.1126/science.aem7174"
+      }
+    }
+  ]
+}
