@@ -1,0 +1,634 @@
+{
+  "date": "2026-12-20",
+  "stats": {
+    "fetched": 459,
+    "fetched_by_source": {
+      "arxiv": 300,
+      "nature": 62,
+      "science": 97
+    },
+    "deduped": 458,
+    "deduped_by_source": {
+      "arxiv": 300,
+      "nature": 62,
+      "science": 96
+    },
+    "excluded": 0,
+    "excluded_by_source": {},
+    "keyword_filtered": 253,
+    "keyword_filtered_by_source": {
+      "arxiv": 253
+    },
+    "keyword_optional_included": 128,
+    "keyword_optional_included_by_source": {
+      "nature": 54,
+      "science": 74
+    },
+    "ranked": 205,
+    "ranked_by_source": {
+      "arxiv": 47,
+      "nature": 62,
+      "science": 96
+    },
+    "source_warnings": 0,
+    "feedback_issue_count": 3,
+    "feedback_warnings": 0,
+    "seen_filtered": 112,
+    "selected_by_source": {
+      "arxiv": 4,
+      "science": 3,
+      "nature": 3
+    }
+  },
+  "analysis": {
+    "daily_summary": "今天筛选出 10 篇论文，来源包括Nature、Science、arXiv。以下总结仅基于题录、摘要和关键词命中，建议阅读原文确认关键结论。",
+    "themes": [],
+    "research_ideas": [
+      {
+        "idea": "围绕“PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 agent、agents、ai agent、ai agents、ai、environment 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 llm、agent、agents、rag、ai、environment 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“Street to Earth: Image Geo-localization with Earth Embedding Fields”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 foundation model、foundation models、rag、ai、earth、satellite、earth observation、environment 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 large language model、large language models、llm、language model、language models、rag、vision-language、ai、environment 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 science 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      }
+    ],
+    "papers": {
+      "arxiv:2612.29306v1": {
+        "summary": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?。摘要要点：LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy.",
+        "contribution": "摘要中最具体的线索是：LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：agent、agents、ai agent、ai agents、ai、environment。题名指向“PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?”。摘要中可用的信息是：LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?”展开；摘要线索显示问题可能与 LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 agent、agents、ai agent、ai agents、ai、environment 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：agent、agents、ai agent、ai agents、ai、environment。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "arxiv:2612.28456v1": {
+        "summary": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents。摘要要点：Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control.",
+        "contribution": "摘要中最具体的线索是：Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：llm、agent、agents、rag、ai、environment。题名指向“When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents”。摘要中可用的信息是：Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents”展开；摘要线索显示问题可能与 Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 llm、agent、agents、rag、ai、environment 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：llm、agent、agents、rag、ai、environment。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "arxiv:2612.28734v1": {
+        "summary": "Street to Earth: Image Geo-localization with Earth Embedding Fields。摘要要点：Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps.",
+        "contribution": "摘要中最具体的线索是：Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：foundation model、foundation models、rag、ai、earth、satellite、earth observation、environment。题名指向“Street to Earth: Image Geo-localization with Earth Embedding Fields”。摘要中可用的信息是：Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Street to Earth: Image Geo-localization with Earth Embedding Fields”展开；摘要线索显示问题可能与 Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 foundation model、foundation models、rag、ai、earth、satellite、earth observation、environment 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：foundation model、foundation models、rag、ai、earth、satellite、earth observation、environment。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "arxiv:2612.28726v1": {
+        "summary": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments。摘要要点：Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first.",
+        "contribution": "摘要中最具体的线索是：Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：large language model、large language models、llm、language model、language models、rag、vision-language、ai、environment。题名指向“RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments”。摘要中可用的信息是：Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments”展开；摘要线索显示问题可能与 Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 large language model、large language models、llm、language model、language models、rag、vision-language、ai、environment 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：large language model、large language models、llm、language model、language models、rag、vision-language、ai、environment。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1126/science.ads9600": {
+        "summary": "Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle。摘要要点：The composition of the lunar mantle records information about the formation and evolution of the Moon.",
+        "contribution": "摘要中最具体的线索是：The composition of the lunar mantle records information about the formation and evolution of the Moon. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Science，关键词匹配：未命中显式关键词。题名指向“Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle”。摘要中可用的信息是：The composition of the lunar mantle records information about the formation and evolution of the Moon. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle”展开；摘要线索显示问题可能与 The composition of the lunar mantle records information about the formation and evolution of the Moon. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Science，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Science，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1126/science.aee6948": {
+        "summary": "Tyrosine halogenation converts α-defensins into potent immunomodulators。摘要要点：Neutrophils are immune cells that eliminate microbes using a powerful arsenal of reactive oxygen species, hypohalous acids, proteases, and antimicrobial peptides, yet how these cytotoxic effectors act in concert remains poorly understood.",
+        "contribution": "摘要中最具体的线索是：Neutrophils are immune cells that eliminate microbes using a powerful arsenal of reactive oxygen species, hypohalous acids, proteases, and antimicrobial peptides, yet how these cytotoxic effectors act in concert remains poorly understood. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Science，关键词匹配：未命中显式关键词。题名指向“Tyrosine halogenation converts α-defensins into potent immunomodulators”。摘要中可用的信息是：Neutrophils are immune cells that eliminate microbes using a powerful arsenal of reactive oxygen species, hypohalous acids, proteases, and antimicrobial peptides, yet how these cytotoxic effectors act in concert remains poorly understood. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Tyrosine halogenation converts α-defensins into potent immunomodulators”展开；摘要线索显示问题可能与 Neutrophils are immune cells that eliminate microbes using a powerful arsenal of reactive oxygen species, hypohalous acids, proteases, and antimicrobial peptides, yet how these cytotoxic effectors act in concert remains poorly understood. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Science，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Science，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1126/science.aef0738": {
+        "summary": "mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations。摘要要点：Messenger RNA (mRNA) sequences generally match the genomic sequence, except for RNA editing or 3′ end polyadenylation.",
+        "contribution": "摘要中最具体的线索是：Messenger RNA (mRNA) sequences generally match the genomic sequence, except for RNA editing or 3′ end polyadenylation. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Science，关键词匹配：未命中显式关键词。题名指向“mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations”。摘要中可用的信息是：Messenger RNA (mRNA) sequences generally match the genomic sequence, except for RNA editing or 3′ end polyadenylation. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations”展开；摘要线索显示问题可能与 Messenger RNA (mRNA) sequences generally match the genomic sequence, except for RNA editing or 3′ end polyadenylation. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Science，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Science，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1038/s41586-026-11438-y": {
+        "summary": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H。当前元数据没有提供摘要，报告只能基于题名、来源和关键词做粗筛。",
+        "contribution": "题名显示它可能是一篇研究 Article，但 Crossref 未提供摘要；建议直接打开原文查看 abstract、图 1 和结论部分，再判断是否值得深读。",
+        "details": "来源为 Nature，关键词匹配：未命中显式关键词。当前只有题名“Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H”和基础元数据，无法可靠判断方法细节、实验对象和结论强度；需要打开原文补齐 abstract、图表和方法部分。",
+        "detail_sections": {
+          "question": "题名指向“Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H”，但缺少摘要，研究问题只能粗略判断。",
+          "method": "方法信息缺失；需要打开原文确认数据、实验、模型或理论推导。",
+          "strengths": "来源为 Nature，可作为候选主刊/预印本条目先进入人工筛选。",
+          "weaknesses": "缺少摘要会显著降低自动总结质量；这类论文不应只凭本报告判断贡献大小。",
+          "next_step": "先补读 abstract 和图表标题，再决定是否加入精读列表。"
+        },
+        "why_read": "来源为 Nature，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "缺少摘要会显著降低自动总结质量；这类论文不应只凭本报告判断贡献大小。"
+      },
+      "doi:10.1038/s41586-026-11437-z": {
+        "summary": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H。当前元数据没有提供摘要，报告只能基于题名、来源和关键词做粗筛。",
+        "contribution": "题名显示它可能是一篇研究 Article，但 Crossref 未提供摘要；建议直接打开原文查看 abstract、图 1 和结论部分，再判断是否值得深读。",
+        "details": "来源为 Nature，关键词匹配：未命中显式关键词。当前只有题名“Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H”和基础元数据，无法可靠判断方法细节、实验对象和结论强度；需要打开原文补齐 abstract、图表和方法部分。",
+        "detail_sections": {
+          "question": "题名指向“Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H”，但缺少摘要，研究问题只能粗略判断。",
+          "method": "方法信息缺失；需要打开原文确认数据、实验、模型或理论推导。",
+          "strengths": "来源为 Nature，可作为候选主刊/预印本条目先进入人工筛选。",
+          "weaknesses": "缺少摘要会显著降低自动总结质量；这类论文不应只凭本报告判断贡献大小。",
+          "next_step": "先补读 abstract 和图表标题，再决定是否加入精读列表。"
+        },
+        "why_read": "来源为 Nature，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "缺少摘要会显著降低自动总结质量；这类论文不应只凭本报告判断贡献大小。"
+      },
+      "doi:10.1038/s41586-026-11367-w": {
+        "summary": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H。摘要要点：Abstract Superconductivity approaching room temperature has recently been reported in ternary lanthanum–scandium (La–Sc) hydrides at pressures above 200 GPa (refs.",
+        "contribution": "摘要中最具体的线索是：Abstract Superconductivity approaching room temperature has recently been reported in ternary lanthanum–scandium (La–Sc) hydrides at pressures above 200 GPa (refs. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Nature，关键词匹配：未命中显式关键词。题名指向“Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H”。摘要中可用的信息是：Abstract Superconductivity approaching room temperature has recently been reported in ternary lanthanum–scandium (La–Sc) hydrides at pressures above 200 GPa (refs. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H”展开；摘要线索显示问题可能与 Abstract Superconductivity approaching room temperature has recently been reported in ternary lanthanum–scandium (La–Sc) hydrides at pressures above 200 GPa (refs. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Nature，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Nature，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      }
+    },
+    "llm_used": false,
+    "warnings": [
+      "LLM authentication failed: HTTP 403 Forbidden. Check GitHub Secrets OPENAI_API_KEY, OPENAI_BASE_URL, and OPENAI_MODEL.",
+      "Skipped LLM analysis for 9 paper(s) after authentication failure."
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.29306v1",
+      "source": "arxiv",
+      "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+      "authors": [
+        "Alan Zhu",
+        "Joseph E. Gonzalez"
+      ],
+      "published": "2026-12-17T18:15:06Z",
+      "updated": "2026-12-17T18:15:06Z",
+      "abstract": "LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. We introduce PluribusBench, a suite of six consensus-building environments in which up to 20 agents with different preferences negotiate in real-time to reach consensus. Evaluating six LMs across 3,600 games, we find that agents are not competent at representing user interests. Agents prompted to maximize reward can be exploited by strategically prompted agents that achieve up to 76% higher reward. Moreover, agents do not truly understand strategic prompts: when all agents are strategically prompted, global reward collapses by up to 84%. Further analysis including more prompts reveals sensitivity to framing and a bias toward early proposals that can be exploited by non-AI programmatic agents. While more recent models appear more robust, older \"weaker\" models still beat them in some settings. Finally, we explore mechanisms and self-play prompt optimization for mitigating these failures. We release all logs, comprising over 700,000 agent actions and 89M generated tokens.",
+      "url": "http://arxiv.org/abs/2612.29306v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29306v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "agent",
+        "agents",
+        "ai agent",
+        "ai agents",
+        "ai",
+        "environment"
+      ],
+      "score": 69.0,
+      "raw": {}
+    },
+    {
+      "id": "arxiv:2612.28456v1",
+      "source": "arxiv",
+      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+      "authors": [
+        "Zihang Yu",
+        "Ruitong Liu",
+        "Siyuan Li",
+        "Junyu Lin",
+        "Yuxuan Tian",
+        "Xiaocen Liu",
+        "Lai Wei"
+      ],
+      "published": "2026-12-17T11:56:05Z",
+      "updated": "2026-12-17T11:56:05Z",
+      "abstract": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors: loss normalization across asymmetric token lengths and target alignment with executed actions. First, sequence-level token pooling weights observations over actions by their length ratio. When action cross-entropy stays unsaturated, inflated near-orthogonal observation gradients can crowd out action updates through AdamW's shared second moments. Second, independently of scalar weights, misaligned or high-surprisal observation targets degrade execution or action legality even after action fitting saturates. In development experiments across ScienceWorld, ALFWorld, and InterCode-SQL, we find that decoupling action and observation averages restores long-observation control and avoids severe reinforcement-learning drift and malformed syntax. Across 1,509 pre-registered sealed tasks, we confirm two key empirical predictions. Pooled loss lowers three-seed ScienceWorld success by 14.05 percentage points, while aligned targets beat same-database mismatches on unseen SQL databases by 4.48 percentage points; three remaining contrasts are non-significant. Our findings suggest that effective joint supervision should pair decoupled token averages with causally aligned observation targets.",
+      "url": "http://arxiv.org/abs/2612.28456v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28456v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "llm",
+        "agent",
+        "agents",
+        "rag",
+        "ai",
+        "environment"
+      ],
+      "score": 68.0,
+      "raw": {}
+    },
+    {
+      "id": "arxiv:2612.28734v1",
+      "source": "arxiv",
+      "title": "Street to Earth: Image Geo-localization with Earth Embedding Fields",
+      "authors": [
+        "Zichao Zeng",
+        "Junyuan Liu",
+        "Xinglei Wang",
+        "Yitai Cheng",
+        "Konstantin Klemmer",
+        "Tao Cheng",
+        "James Haworth",
+        "Jan Boehm"
+      ],
+      "published": "2026-12-17T14:09:18Z",
+      "updated": "2026-12-17T14:09:18Z",
+      "abstract": "Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps. However, such reference galleries can be costly to collect, store, update, and scale to dense geographic coverage. Recent Earth observation foundation models offer a simpler reference source: broadly available satellite observations are transformed into location-indexed, compact, precomputed embedding fields which are easy to update and rich in natural and built-environment semantics. We formulate Street-view to Earth-embedding Geo-Localization (S2EGL), a task setting that localizes street-view images against dense Earth embedding fields. To support systematic evaluation, we align multi-city street-view data with several Earth embedding sources and design approaches for both labeled-gallery retrieval and dense city-scale search. We further benchmark combinations of visual foundation models and Earth embeddings under a unified cross-representation alignment framework. As a lightweight spatial baseline for this setting, we introduce Spatial Earth-Embedding Kernel (SEEK), which aggregates center and neighboring Earth embeddings with shared kernel weights to address local spatial mismatch. Within-city experiments across multiple visual encoders and Earth embedding models establish S2EGL baselines and show consistent retrieval gains from local Earth embedding structure. Compared with higher-dimensional reference descriptors, low-dimensional Earth descriptors reduce storage by up to 132 times and speed up exact search by up to 66 times.",
+      "url": "http://arxiv.org/abs/2612.28734v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28734v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "foundation model",
+        "foundation models",
+        "rag",
+        "ai",
+        "earth",
+        "satellite",
+        "earth observation",
+        "environment"
+      ],
+      "score": 65.0,
+      "raw": {}
+    },
+    {
+      "id": "arxiv:2612.28726v1",
+      "source": "arxiv",
+      "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+      "authors": [
+        "Mengyang Li",
+        "Shengmin Song",
+        "Youquan Liu",
+        "Wenhui Wei",
+        "Alan Liang",
+        "Yu Yang",
+        "Runnan Chen",
+        "Yuexin Ma"
+      ],
+      "published": "2026-12-17T14:05:36Z",
+      "updated": "2026-12-17T14:05:36Z",
+      "abstract": "Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first. We introduce RAC-Nav (Reach, Avoid, Comply), combining a closed-loop benchmark (RAC-NavBench) with a real-time safety harness (RAC-Harness). RAC-NavBench spans 32 indoor, outdoor, and transitional scenes (1,701,012 m$^2$), 269 routes (15.8 km), and 1,614 PointGoal and vision-and-language navigation (VLN) episodes across three nested crowd loads. Evaluating 25 specialized policies, two open-source vision-language models, four frontier large language models (LLMs), and human teleoperation yields three findings on the paired subset. (I) Crowds collapse safe arrivals despite high compliance: with a local planner, frontier LLMs average 78.1% PointGoal and 61.7% VLN arrival in moderate crowds, yet only 21.1% and 12.5% arrive without robot-initiated contact (SafeSR), trailing human VLN (28.1%). (II) Delegation cuts API costs by up to 62% compared with discrete control yet lowers PointGoal SafeSR across all four models, whereas a 10 Hz predictive guard raises SafeSR without LLM calls. (III) Under blocking execution, pooled GPT-6.2 Astra SafeSR falls from 17.2% with simulation paused during inference to 6.3% in real time. Accordingly, RAC-Harness pairs asynchronous buffering with this guard without retraining, raising pooled SafeSR $5.2\\times$ to 32.8% in real time (28.1% VLN, matching observed human SafeSR), $2.7\\times$ to 46.9% paused, and real-time RAC-SR@80 from 4.7% to 25.0%. On quadruped and humanoid robots, it deploys directly, avoids pedestrians, and keeps moving during cloud calls. Safe social navigation thus requires evaluating arrival, avoidance, and compliance in real time while supervising local motion between decisions.",
+      "url": "http://arxiv.org/abs/2612.28726v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28726v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "large language model",
+        "large language models",
+        "llm",
+        "language model",
+        "language models",
+        "rag",
+        "vision-language",
+        "ai",
+        "environment"
+      ],
+      "score": 65.0,
+      "raw": {}
+    },
+    {
+      "id": "doi:10.1126/science.ads9600",
+      "source": "science",
+      "title": "Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle",
+      "authors": [
+        "Makiko Ohtake",
+        "Kazuto Saiki",
+        "Yusuke Nakauchi",
+        "Hiroshi Nagaoka",
+        "Risa Miyazaki",
+        "Masaki N. Nishino",
+        "Satoru Yamamoto",
+        "Hiroyuki Sato",
+        "Chikatoshi Honda",
+        "Yoshiaki Ishihara",
+        "Ryusuke Nishitani",
+        "Iori Kajitani",
+        "Yasuhiro Yokota",
+        "Shinichiro Sakai",
+        "Shujiro Sawai",
+        "Seisuke Fukuda",
+        "Kenichi Kushiki"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-18",
+      "abstract": "The composition of the lunar mantle records information about the formation and evolution of the Moon. However, no lunar samples are known to be directly derived from the mantle. We use data from the Smart Lander for Investigating Moon to study a rock located at the landing site, near Shioli crater. The mineralogy, clast size, and Mg# (molar ratio between Mg and Fe) of the rock indicate that its olivine content was sourced from the lunar mantle. Combining this in-situ measurement with global observations from orbit by the Selenological and Engineering Explorer (Kaguya), we calculate the Mg# of the shallow part of the mantle. The resulting value is consistent with models of lunar mantle overturn and constrains the bulk composition of the Moon.",
+      "url": "https://doi.org/10.1126/science.ads9600",
+      "pdf_url": "",
+      "doi": "10.1126/science.ads9600",
+      "journal": "Science",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 44.0,
+      "raw": {
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "reference_count": 77,
+        "resource_url": "https://www.science.org/doi/10.1126/science.ads9600"
+      }
+    },
+    {
+      "id": "doi:10.1126/science.aee6948",
+      "source": "science",
+      "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
+      "authors": [
+        "Alessandro Foti",
+        "Robert Hurwitz",
+        "Kathrin Textoris-Taube",
+        "Miha Milek",
+        "Adam Pickrum",
+        "Ashley Castellaw",
+        "Hee Jin Kim",
+        "Ravishankar Chandrasekaran",
+        "Stefan Becker",
+        "Venus Singh Mithu",
+        "Renate Krueger",
+        "Horst von Bernuth",
+        "Michael Mülleder",
+        "Abin Biswas",
+        "Pauline Fahjen",
+        "Moritz Winkler",
+        "Ulrike Abu Abed",
+        "Daniel Humme",
+        "Stephanie Thee",
+        "Antje Prasse",
+        "Benjamin Seeliger",
+        "Thorben Pape",
+        "Vincent Casteleyn",
+        "Dario von Wedel",
+        "Gopinath Krishnamoorthy",
+        "Martin Witzenrath",
+        "Maike Willers",
+        "Dorothee Viemann",
+        "Dieter Beule",
+        "Christian Griesinger",
+        "Markus Ralser",
+        "Victor J. Torres",
+        "Arturo Zychlinsky"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "abstract": "Neutrophils are immune cells that eliminate microbes using a powerful arsenal of reactive oxygen species, hypohalous acids, proteases, and antimicrobial peptides, yet how these cytotoxic effectors act in concert remains poorly understood. Here, we identify an unrecognized synergy between oxidative and nonoxidative neutrophil defenses. Myeloperoxidase-derived hypohalous acids selectively halogenate α-defensins [human neutrophil peptides 1 to 3 (HNP1–3)] at tyrosine residues. This posttranslational modification occurs in both human and rat neutrophils and is prominent in diseases marked by neutrophil-rich inflammation. Halogenation increased HNP1 hydrophobicity without altering its structure, reprogramming these peptides into potent immunomodulatory mediators. Our analysis of the human haloproteome revealed an oxidative mechanism by which hypohalous acids rewire immune protein functions, uncovering an unexpected layer of cooperation between neutrophil effector systems.",
+      "url": "https://doi.org/10.1126/science.aee6948",
+      "pdf_url": "",
+      "doi": "10.1126/science.aee6948",
+      "journal": "Science",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 44.0,
+      "raw": {
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "volume": "394",
+        "issue": "6830",
+        "page": null,
+        "reference_count": 79,
+        "resource_url": "https://www.science.org/doi/10.1126/science.aee6948"
+      }
+    },
+    {
+      "id": "doi:10.1126/science.aef0738",
+      "source": "science",
+      "title": "mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations",
+      "authors": [
+        "Jianheng Fox Liu",
+        "Luke S. Nicholson",
+        "Xizi Chen",
+        "Huiyong Cheng",
+        "Elias Harold",
+        "Wanjun Li",
+        "Xinxin Wang",
+        "Shino Murakami",
+        "Qiuying Chen",
+        "Michael G. Kharas",
+        "Yanhui Xu",
+        "Samie R. Jaffrey"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "abstract": "Messenger RNA (mRNA) sequences generally match the genomic sequence, except for RNA editing or 3′ end polyadenylation. Here, we describe a form of mRNA processing that adds uridine or adenosine nucleotides to the 5′ end of mRNAs during transcription initiation, which we refer to as 5′ expansion. This 5′ expansion occurs at transcription start sites containing short uridine or adenosine tracts. It arises when short nascent transcripts dissociate and reanneal upstream on the DNA template. We found that high uridine triphosphate (UTP) levels promote reinitiation of these otherwise abortive transcripts, leading to 5′ expansions and increased gene expression. Thousands of genes undergo 5′ expansion, which is evolutionarily conserved and dynamically regulated. Our results reveal a cotranscriptional mechanism that couples nucleotide availability to the mRNA 5′ sequence and to gene expression.",
+      "url": "https://doi.org/10.1126/science.aef0738",
+      "pdf_url": "",
+      "doi": "10.1126/science.aef0738",
+      "journal": "Science",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 44.0,
+      "raw": {
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "volume": "394",
+        "issue": "6830",
+        "page": null,
+        "reference_count": 59,
+        "resource_url": "https://www.science.org/doi/10.1126/science.aef0738"
+      }
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11438-y",
+      "source": "nature",
+      "title": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+      "authors": [
+        "Yinggang Song",
+        "Chuanheng Ma",
+        "Hongbo Wang",
+        "Mi Zhou",
+        "Yongshuang Yang",
+        "Yanpeng Qi",
+        "Weizheng Cao",
+        "Shourui Li",
+        "Hanyu Liu",
+        "Guangtao Liu",
+        "Yanming Ma"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-19",
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s41586-026-11438-y",
+      "pdf_url": "",
+      "doi": "10.1038/s41586-026-11438-y",
+      "journal": "Nature",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 40.0,
+      "raw": {
+        "publisher": "Springer Science and Business Media LLC",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "reference_count": 51,
+        "resource_url": "https://www.nature.com/articles/s41586-026-11438-y"
+      }
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11437-z",
+      "source": "nature",
+      "title": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H",
+      "authors": [
+        "Xinyue Wu",
+        "Su Chen",
+        "Jianning Guo",
+        "Yulong Wang",
+        "Yuzhi Chen",
+        "Mingyu Zhang",
+        "Xiaoli Huang",
+        "Tian Cui"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-19",
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s41586-026-11437-z",
+      "pdf_url": "",
+      "doi": "10.1038/s41586-026-11437-z",
+      "journal": "Nature",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 40.0,
+      "raw": {
+        "publisher": "Springer Science and Business Media LLC",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "reference_count": 48,
+        "resource_url": "https://www.nature.com/articles/s41586-026-11437-z"
+      }
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11367-w",
+      "source": "nature",
+      "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+      "authors": [
+        "Feng Du",
+        "Chunyu Mark Guo",
+        "Vasily S. Minkov",
+        "Panpan Kong",
+        "Mohamed Mezouar",
+        "Björn Wehinger",
+        "Konstantin V. Glazyrin",
+        "Alexander P. Drozdov",
+        "Philip J. W. Moll"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-19",
+      "abstract": "Abstract Superconductivity approaching room temperature has recently been reported in ternary lanthanum–scandium (La–Sc) hydrides at pressures above 200 GPa (refs. 1,2 ); however, another study did not reproduce the reported high-superconducting-transition-temperature ( T c ) state 3 . This discrepancy highlights the importance of experimental reproducibility in high-pressure hydride superconductivity research, particularly given the considerable technical challenges of sample synthesis and electrical transport measurements at pressures exceeding 200 GPa. Here we develop an in situ fabrication and transfer process based on focused-ion-beam techniques to prepare microstructured LaSc 2 precursors and synthesize La–Sc hydrides at pressures of 240–260 GPa. Electrical transport measurements reveal superconducting behaviour with onset transition temperatures $${T}_{{\\rm{c}}}^{\\mathrm{onset}}$$ T c onset ranging from 258 K to 267 K (zero-resistance temperature $${T}_{{\\rm{c}}}^{\\mathrm{zero}}$$ T c zero up to 243 K). Zero resistance is observed within our experimental detection limit and persists to the lowest measured temperature of 2 K, and the superconducting transition shifts to lower temperatures under applied magnetic fields and remains stable for more than 280 days. Furthermore, we observe hysteresis in the magnetoresistance below $${T}_{{\\rm{c}}}^{\\mathrm{onset}}$$ T c onset , providing evidence for vortex pinning in La–Sc hydrides, a characteristic feature of type-II superconductivity. We also observe magnetoresistance oscillations that may reflect Josephson interference between multiple superconducting paths. Our work further substantiates near-room-temperature superconductivity in ternary La–Sc hydrides under high pressure and opens opportunities for pursuing superconducting quantum functionalities based on hydride superconductors.",
+      "url": "https://doi.org/10.1038/s41586-026-11367-w",
+      "pdf_url": "",
+      "doi": "10.1038/s41586-026-11367-w",
+      "journal": "Nature",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 40.0,
+      "raw": {
+        "publisher": "Springer Science and Business Media LLC",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "reference_count": 38,
+        "resource_url": "https://www.nature.com/articles/s41586-026-11367-w"
+      }
+    }
+  ]
+}
