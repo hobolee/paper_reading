@@ -1,0 +1,665 @@
+{
+  "date": "2026-12-23",
+  "stats": {
+    "fetched": 457,
+    "fetched_by_source": {
+      "arxiv": 300,
+      "nature": 60,
+      "science": 97
+    },
+    "deduped": 457,
+    "deduped_by_source": {
+      "arxiv": 300,
+      "nature": 60,
+      "science": 97
+    },
+    "excluded": 0,
+    "excluded_by_source": {},
+    "keyword_filtered": 267,
+    "keyword_filtered_by_source": {
+      "arxiv": 267
+    },
+    "keyword_optional_included": 127,
+    "keyword_optional_included_by_source": {
+      "nature": 52,
+      "science": 75
+    },
+    "ranked": 190,
+    "ranked_by_source": {
+      "arxiv": 33,
+      "nature": 60,
+      "science": 97
+    },
+    "source_warnings": 0,
+    "feedback_issue_count": 3,
+    "feedback_warnings": 0,
+    "seen_filtered": 125,
+    "selected_by_source": {
+      "arxiv": 4,
+      "science": 3,
+      "nature": 3
+    }
+  },
+  "analysis": {
+    "daily_summary": "今天筛选出 10 篇论文，来源包括Nature、Science、arXiv。以下总结仅基于题录、摘要和关键词命中，建议阅读原文确认关键结论。",
+    "themes": [],
+    "research_ideas": [
+      {
+        "idea": "围绕“LEAH: Jointly Training LLM Agents to Act and Revise Their Harness”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 large language model、llm、language model、agent、agents、rag、ai、environment 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 foundation model、foundation models、agent、agents、ai agent、ai agents、multimodal、ai、environmental、environment 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 agent、agents、ai agent、ai agents、ai、environment 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 llm、agent、agents、ai、symbolic reasoning、neuro-symbolic 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      },
+      {
+        "idea": "围绕“Repeated evolution of sociality is associated with reduced mutation rates in spiders”做一个小型 follow-up：验证其中的方法或发现能否迁移到你的目标任务。",
+        "why": "它与 science 相关，适合转化为可检查的研究假设，而不只是阅读材料。",
+        "first_step": "先读摘要、方法和主要图表，记录一个可复现实验或可替换数据集。",
+        "risk": "目前只基于题录/摘要生成，真实可行性取决于原文数据、代码和实验细节。"
+      }
+    ],
+    "papers": {
+      "arxiv:2612.36154v1": {
+        "summary": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness。摘要要点：Large language model (LLM) agents rely on a harness that structures their context and mediates their interactions with tools and the environment.",
+        "contribution": "摘要中最具体的线索是：Large language model (LLM) agents rely on a harness that structures their context and mediates their interactions with tools and the environment. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：large language model、llm、language model、agent、agents、rag、ai、environment。题名指向“LEAH: Jointly Training LLM Agents to Act and Revise Their Harness”。摘要中可用的信息是：Large language model (LLM) agents rely on a harness that structures their context and mediates their interactions with tools and the environment. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“LEAH: Jointly Training LLM Agents to Act and Revise Their Harness”展开；摘要线索显示问题可能与 Large language model (LLM) agents rely on a harness that structures their context and mediates their interactions with tools and the environment. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 large language model、llm、language model、agent、agents、rag、ai、environment 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：large language model、llm、language model、agent、agents、rag、ai、environment。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "arxiv:2612.35217v1": {
+        "summary": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming。摘要要点：Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences.",
+        "contribution": "摘要中最具体的线索是：Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：foundation model、foundation models、agent、agents、ai agent、ai agents、multimodal、ai、environmental、environment。题名指向“Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming”。摘要中可用的信息是：Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming”展开；摘要线索显示问题可能与 Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 foundation model、foundation models、agent、agents、ai agent、ai agents、multimodal、ai、environmental、environment 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：foundation model、foundation models、agent、agents、ai agent、ai agents、multimodal、ai、environmental、environment。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "arxiv:2612.35297v1": {
+        "summary": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks。摘要要点：AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear.",
+        "contribution": "摘要中最具体的线索是：AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：agent、agents、ai agent、ai agents、ai、environment。题名指向“CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks”。摘要中可用的信息是：AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks”展开；摘要线索显示问题可能与 AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 agent、agents、ai agent、ai agents、ai、environment 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：agent、agents、ai agent、ai agents、ai、environment。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "arxiv:2612.36094v1": {
+        "summary": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception。摘要要点：Social deduction games demand reasoning and decision-making under uncertainty and deception.",
+        "contribution": "摘要中最具体的线索是：Social deduction games demand reasoning and decision-making under uncertainty and deception. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 arXiv，关键词匹配：llm、agent、agents、ai、symbolic reasoning、neuro-symbolic。题名指向“Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception”。摘要中可用的信息是：Social deduction games demand reasoning and decision-making under uncertainty and deception. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception”展开；摘要线索显示问题可能与 Social deduction games demand reasoning and decision-making under uncertainty and deception. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 arXiv，且与 llm、agent、agents、ai、symbolic reasoning、neuro-symbolic 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 arXiv，关键词匹配：llm、agent、agents、ai、symbolic reasoning、neuro-symbolic。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1126/science.aeb4028": {
+        "summary": "Repeated evolution of sociality is associated with reduced mutation rates in spiders。摘要要点：Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear.",
+        "contribution": "摘要中最具体的线索是：Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Science，关键词匹配：未命中显式关键词。题名指向“Repeated evolution of sociality is associated with reduced mutation rates in spiders”。摘要中可用的信息是：Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Repeated evolution of sociality is associated with reduced mutation rates in spiders”展开；摘要线索显示问题可能与 Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Science，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Science，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1126/science.aej0732": {
+        "summary": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense。摘要要点：Type III-E CRISPR-Cas systems couple target RNA recognition to Csx29-mediated proteolysis, but how this activity triggers antiphage defense remains unclear.",
+        "contribution": "摘要中最具体的线索是：Type III-E CRISPR-Cas systems couple target RNA recognition to Csx29-mediated proteolysis, but how this activity triggers antiphage defense remains unclear. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Science，关键词匹配：未命中显式关键词。题名指向“RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense”。摘要中可用的信息是：Type III-E CRISPR-Cas systems couple target RNA recognition to Csx29-mediated proteolysis, but how this activity triggers antiphage defense remains unclear. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense”展开；摘要线索显示问题可能与 Type III-E CRISPR-Cas systems couple target RNA recognition to Csx29-mediated proteolysis, but how this activity triggers antiphage defense remains unclear. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Science，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Science，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1126/science.aec8672": {
+        "summary": "Eating battery noodles for in-body power。摘要要点：Advancement of in-body biomedical devices toward sustainable operation and miniaturization has been hindered by bulky preintegrated batteries, necessitating invasive implantation and replacement with life-threatening complication risks.",
+        "contribution": "摘要中最具体的线索是：Advancement of in-body biomedical devices toward sustainable operation and miniaturization has been hindered by bulky preintegrated batteries, necessitating invasive implantation and replacement with life-threatening complication risks. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Science，关键词匹配：未命中显式关键词。题名指向“Eating battery noodles for in-body power”。摘要中可用的信息是：Advancement of in-body biomedical devices toward sustainable operation and miniaturization has been hindered by bulky preintegrated batteries, necessitating invasive implantation and replacement with life-threatening complication risks. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Eating battery noodles for in-body power”展开；摘要线索显示问题可能与 Advancement of in-body biomedical devices toward sustainable operation and miniaturization has been hindered by bulky preintegrated batteries, necessitating invasive implantation and replacement with life-threatening complication risks. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Science，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Science，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1038/s41586-026-11418-2": {
+        "summary": "Cohesion establishment by CTCF and MCM3。摘要要点：Abstract Cohesin builds DNA loops to shape the interphase genome, and holds the sister chromatids together to ensure genomic stability 1–3 .",
+        "contribution": "摘要中最具体的线索是：Abstract Cohesin builds DNA loops to shape the interphase genome, and holds the sister chromatids together to ensure genomic stability 1–3 . 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Nature，关键词匹配：未命中显式关键词。题名指向“Cohesion establishment by CTCF and MCM3”。摘要中可用的信息是：Abstract Cohesin builds DNA loops to shape the interphase genome, and holds the sister chromatids together to ensure genomic stability 1–3 . 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“Cohesion establishment by CTCF and MCM3”展开；摘要线索显示问题可能与 Abstract Cohesin builds DNA loops to shape the interphase genome, and holds the sister chromatids together to ensure genomic stability 1–3 . 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Nature，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Nature，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1038/s41586-026-11390-x": {
+        "summary": "A paired superficial adenohypophysis is ancestral for jawed vertebrates。摘要要点：Abstract The cranial placodes, a key evolutionary innovation of vertebrates, give rise to important components of the sensory organs and the central nervous system.",
+        "contribution": "摘要中最具体的线索是：Abstract The cranial placodes, a key evolutionary innovation of vertebrates, give rise to important components of the sensory organs and the central nervous system. 阅读时应重点核对它把什么问题变得更可测、可解释或可复现，以及相对已有工作的增量在哪里。",
+        "details": "来源为 Nature，关键词匹配：未命中显式关键词。题名指向“A paired superficial adenohypophysis is ancestral for jawed vertebrates”。摘要中可用的信息是：Abstract The cranial placodes, a key evolutionary innovation of vertebrates, give rise to important components of the sensory organs and the central nervous system. 建议展开阅读时优先核对问题定义、数据或实验对象、核心方法、对照基线和结论边界。",
+        "detail_sections": {
+          "question": "这篇论文围绕“A paired superficial adenohypophysis is ancestral for jawed vertebrates”展开；摘要线索显示问题可能与 Abstract The cranial placodes, a key evolutionary innovation of vertebrates, give rise to important components of the sensory organs and the central nervous system. 有关。",
+          "method": "元数据没有给出完整方法；需要查看摘要全文、方法部分和关键图表确认实验或建模流程。",
+          "strengths": "它来自 Nature，且与 未命中显式关键词 相关；如果摘要线索成立，可能提供一个值得跟进的问题设定或证据对象。",
+          "weaknesses": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。",
+          "next_step": "优先打开原文 abstract、图 1 和方法概览，记录数据来源、对照基线和主要结论的证据链。"
+        },
+        "why_read": "来源为 Nature，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "这是基于题录和摘要的初步判断；需要打开原文核对实验设计、对照基线、统计显著性和适用边界。"
+      },
+      "doi:10.1038/s41586-026-11443-1": {
+        "summary": "O-Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition。当前元数据没有提供摘要，报告只能基于题名、来源和关键词做粗筛。",
+        "contribution": "题名显示它可能是一篇研究 Article，但 Crossref 未提供摘要；建议直接打开原文查看 abstract、图 1 和结论部分，再判断是否值得深读。",
+        "details": "来源为 Nature，关键词匹配：未命中显式关键词。当前只有题名“O-Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition”和基础元数据，无法可靠判断方法细节、实验对象和结论强度；需要打开原文补齐 abstract、图表和方法部分。",
+        "detail_sections": {
+          "question": "题名指向“O-Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition”，但缺少摘要，研究问题只能粗略判断。",
+          "method": "方法信息缺失；需要打开原文确认数据、实验、模型或理论推导。",
+          "strengths": "来源为 Nature，可作为候选主刊/预印本条目先进入人工筛选。",
+          "weaknesses": "缺少摘要会显著降低自动总结质量；这类论文不应只凭本报告判断贡献大小。",
+          "next_step": "先补读 abstract 和图表标题，再决定是否加入精读列表。"
+        },
+        "why_read": "来源为 Nature，关键词匹配：未命中显式关键词。如果它与当前主题、主刊优先级或你近期反馈偏好一致，值得先快速浏览摘要和关键图表。",
+        "limitations": "缺少摘要会显著降低自动总结质量；这类论文不应只凭本报告判断贡献大小。"
+      }
+    },
+    "llm_used": false,
+    "warnings": [
+      "LLM authentication failed: HTTP 403 Forbidden. Check GitHub Secrets OPENAI_API_KEY, OPENAI_BASE_URL, and OPENAI_MODEL.",
+      "Skipped LLM analysis for 9 paper(s) after authentication failure."
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.36154v1",
+      "source": "arxiv",
+      "title": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
+      "authors": [
+        "Jiangweizhi Peng",
+        "Adel Elmahdy",
+        "Jiaxiang Li",
+        "Ruida Zhou",
+        "George Cheng",
+        "Taha Kass-Hout",
+        "Cao Xiao",
+        "Mingyi Hong"
+      ],
+      "published": "2026-12-22T02:42:08Z",
+      "updated": "2026-12-22T02:42:08Z",
+      "abstract": "Large language model (LLM) agents rely on a harness that structures their context and mediates their interactions with tools and the environment. A useful harness must fit what the model can already do and adapt to what the task requires at each step. Most existing approaches fall short on both counts: they optimize either the model or the harness while holding the other fixed, and the resulting harness applies the same guidance throughout a task. We propose LEAH, which jointly trains an agent to decide when and how to revise its harness during execution and to take environment actions under the resulting harness. A harness revision can shape multiple subsequent actions, making its value depend on the execution behavior it induces. To account for this dependence, LEAH uses hierarchical reinforcement learning with separate advantage estimates that credit revisions for downstream execution and evaluate environment actions relative to their harness context. Across three agent benchmarks, LEAH outperforms both training under a fixed harness and joint training without hierarchical credit assignment. It achieves a 96.43% success rate on ALFWorld, a task goal completion score of 65.48 on AppWorld Test-Normal, and a 76.04% success rate on MedAgentGym. Our analysis further shows that joint hierarchical training leads the model and its harness to co-adapt: harness revisions become more relevant and actionable, and the model becomes better at leveraging them during execution.",
+      "url": "http://arxiv.org/abs/2612.36154v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36154v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "large language model",
+        "llm",
+        "language model",
+        "agent",
+        "agents",
+        "rag",
+        "ai",
+        "environment"
+      ],
+      "score": 78.0,
+      "raw": {}
+    },
+    {
+      "id": "arxiv:2612.35217v1",
+      "source": "arxiv",
+      "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+      "authors": [
+        "Tuğçe Nur Pekçetin",
+        "Michael F. Xu",
+        "Bilge Mutlu"
+      ],
+      "published": "2026-12-21T16:59:23Z",
+      "updated": "2026-12-21T16:59:23Z",
+      "abstract": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human adversaries iteratively probe deployed robots during live tasks. In a two-week deployment, eight teams conducted 78 annotated adversarial trials across three embodiments: a desktop robot, a wheeled assistant, and a mobile manipulator. Testers elicited constraint violations in 70.5% (55/78) of trials, spanning task integrity, authorization, information handling, safety, and spatial boundaries. Robots frequently remained conversationally fluent and responsive while violating constraints, showing that apparent functionality does not guarantee appropriate behavior. We trace how these vulnerabilities compare to those of digital AI agents and how physical embodiment shapes their manifestation. This work contributes an empirical auditing protocol for live interaction and a multi-platform account of interaction vulnerabilities in foundation-model-driven robots.",
+      "url": "http://arxiv.org/abs/2612.35217v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35217v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "foundation model",
+        "foundation models",
+        "agent",
+        "agents",
+        "ai agent",
+        "ai agents",
+        "multimodal",
+        "ai",
+        "environmental",
+        "environment"
+      ],
+      "score": 74.0,
+      "raw": {}
+    },
+    {
+      "id": "arxiv:2612.35297v1",
+      "source": "arxiv",
+      "title": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks",
+      "authors": [
+        "Quinn Burke",
+        "Antonio Mejia",
+        "Ang Chen",
+        "Deepak Bhaskaran",
+        "Yinfang Chen",
+        "Joey Dodds",
+        "Hui Guan",
+        "Xiaowei Li",
+        "Amber Liu",
+        "Xiang Liu",
+        "Jingjia Peng",
+        "Jayanth Srinivasa",
+        "Luyi Xing",
+        "Tianyin Xu",
+        "Daniel Yue Zhang"
+      ],
+      "published": "2026-12-21T17:32:37Z",
+      "updated": "2026-12-21T17:32:37Z",
+      "abstract": "AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configuring resources and monitoring, to repairing failures. Each attempt runs against a high-fidelity AWS emulator and is programmatically graded on the final state of the environment, action safety, and cost. Our findings show that even the best agents are not yet capable DevOps engineers. Across ten models and six agent harnesses, the best configuration passes 61% of its attempts, most pass fewer than half, and 18% of the attempts that pass take an unsafe action. Of the failed attempts, at most 1.8% arose from missing knowledge of a service, while 84% surveyed only part of the environment and 95% claimed the task was complete, yet only 9% ran a final check that could have revealed the failure. Thus, the gap lies not in what agents know about the cloud, but in how they discover the environment and verify their work. We discuss the implications of this benchmark and release it in open source.",
+      "url": "http://arxiv.org/abs/2612.35297v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35297v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.AI",
+        "cs.OS"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "agent",
+        "agents",
+        "ai agent",
+        "ai agents",
+        "ai",
+        "environment"
+      ],
+      "score": 72.0,
+      "raw": {}
+    },
+    {
+      "id": "arxiv:2612.36094v1",
+      "source": "arxiv",
+      "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
+      "authors": [
+        "Chenyuan Zhang",
+        "Haochong Luo",
+        "Guang Hu",
+        "Hamid Rezatofighi",
+        "Buser Say",
+        "Mor Vered"
+      ],
+      "published": "2026-12-22T01:27:59Z",
+      "updated": "2026-12-22T01:27:59Z",
+      "abstract": "Social deduction games demand reasoning and decision-making under uncertainty and deception. Existing LLM-based and neuro-symbolic agents track beliefs over hidden roles, but they select actions by prompting, heuristics, or policies trained for a single game rather than by planning over their beliefs. We formulate these games as Partially Observable Stochastic Games. Taking the perspective of a single controlled agent with opponent models of the others, we reduce the problem to a POMDP over the hidden roles, in which the agent plans over its beliefs. This yields, to our knowledge, the first principled way to integrate LLMs with symbolic reasoning in social deduction games for both inference and action selection. An LLM supplies the likelihood of each opponent's actions, a symbolic tracker turns it into an explicit posterior over roles, and the same likelihood drives the planner that selects information-gathering actions. Across games, a Bayesian profile of each player adapts this opponent model to recurring opponents. We evaluate the agent on two social deduction games, Tofu Kingdom and The Resistance. It outperforms LLM-only and neuro-symbolic baselines, and belief-guided planning selects better actions than an LLM given the same belief. The cross-game profiles bring large further gains.",
+      "url": "http://arxiv.org/abs/2612.36094v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36094v1",
+      "doi": "",
+      "journal": "arXiv",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "image_url": "",
+      "keyword_matches": [
+        "llm",
+        "agent",
+        "agents",
+        "ai",
+        "symbolic reasoning",
+        "neuro-symbolic"
+      ],
+      "score": 71.0,
+      "raw": {}
+    },
+    {
+      "id": "doi:10.1126/science.aeb4028",
+      "source": "science",
+      "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+      "authors": [
+        "Jilong Ma",
+        "Anne Aagaard",
+        "Jesper Bechsgaard",
+        "Anja Ebert",
+        "Peter Sørud Porsborg",
+        "Iva Kovacic",
+        "Sarah Mak",
+        "Joseph Nesme",
+        "M. Thomas P. Gilbert",
+        "Peter Andersen",
+        "Palle Villesen",
+        "Trine Bilde",
+        "Mikkel Heide Schierup"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "abstract": "Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear. We investigated this question in the spider genus Stegodyphus , in which sociality evolved independently three times within the past million years and is associated with reduced effective population sizes ( N e ). Each transition to sociality was associated with an approximate 50% reduction in the de novo germline mutation rate. This contrasts with the drift-barrier hypothesis, which predicts reduced selection efficacy in populations with small N e to increase mutation rates. Reduced mutation rates were not accompanied by increased expression of DNA repair pathways and occurred across mutational classes and in somatic tissue. Our results instead imply that convergent life-history changes, including smaller body size and fewer but larger eggs, can rapidly reshape mutation rates.",
+      "url": "https://doi.org/10.1126/science.aeb4028",
+      "pdf_url": "",
+      "doi": "10.1126/science.aeb4028",
+      "journal": "Science",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 42.0,
+      "raw": {
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "volume": "394",
+        "issue": "6830",
+        "page": null,
+        "reference_count": 90,
+        "resource_url": "https://www.science.org/doi/10.1126/science.aeb4028"
+      }
+    },
+    {
+      "id": "doi:10.1126/science.aej0732",
+      "source": "science",
+      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+      "authors": [
+        "Jiancheng An",
+        "Jiayan Zhang",
+        "Kotaro Chihara",
+        "Yukari Isayama",
+        "Satoshi Hiraoka",
+        "Maki Sugaya",
+        "Tomomi Sumida",
+        "Kotaro Kiga",
+        "Kazuki Kato"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "abstract": "Type III-E CRISPR-Cas systems couple target RNA recognition to Csx29-mediated proteolysis, but how this activity triggers antiphage defense remains unclear. In this study, we identify a previously uncharacterized type III-E pathway in which the Cas7-11:Csx29 complex from a Desulfobacteraceae bacterium cleaves the CRISPR-associated hemolysin-like protein CahL in a target-RNA–dependent manner. Cryo–electron microscopy structures and biochemical reconstitution show that cleaved CahL oligomerizes into a large membrane-permeabilizing pore termed Craspore. In heterologously reconstituted bacteria, Craspore formation induces host-cell death and reduces phage propagation. We further engineered this RNA-guided protease–pore pathway into a programmable cell-killing system that can be redirected toward defined transcripts. These findings define a type III-E defense pathway that converts RNA-guided proteolysis into pore-forming abortive infection, highlighting the functional diversity of type III-E CRISPR proteases.",
+      "url": "https://doi.org/10.1126/science.aej0732",
+      "pdf_url": "",
+      "doi": "10.1126/science.aej0732",
+      "journal": "Science",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 42.0,
+      "raw": {
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "volume": "394",
+        "issue": "6830",
+        "page": "1324-1329",
+        "reference_count": 61,
+        "resource_url": "https://www.science.org/doi/10.1126/science.aej0732"
+      }
+    },
+    {
+      "id": "doi:10.1126/science.aec8672",
+      "source": "science",
+      "title": "Eating battery noodles for in-body power",
+      "authors": [
+        "Xinheng Yan",
+        "Peng Zhai",
+        "Sijia Yu",
+        "Chenglong Wang",
+        "Zhen Wang",
+        "Siyuan Wang",
+        "Shuxian Pang",
+        "Zhu He",
+        "Shuzhuang Wang",
+        "Sihui Yu",
+        "Yimeng Wang",
+        "Qin Tang",
+        "Jialin Li",
+        "Shurui Cong",
+        "Chumeng Jiang",
+        "Ziwei Liu",
+        "Wenjun Li",
+        "Pengzhou Li",
+        "Xiaocheng Gong",
+        "Wenna Wu",
+        "Haixin Yao",
+        "Xinyuan Yang",
+        "Mingzhuo Li",
+        "Wensi Zhu",
+        "Baojun Gu",
+        "Daosheng Deng",
+        "Luoran Shang",
+        "Xueying Chen",
+        "Lihua Zhang",
+        "Weichao Yu",
+        "Zhaoqing Tang",
+        "Ting Liu",
+        "Meng Liao",
+        "Chen Zhao",
+        "Songlin Zhang",
+        "Bingjie Wang",
+        "Peining Chen",
+        "Meifang Zhu",
+        "Xuemei Sun",
+        "Huisheng Peng"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "abstract": "Advancement of in-body biomedical devices toward sustainable operation and miniaturization has been hindered by bulky preintegrated batteries, necessitating invasive implantation and replacement with life-threatening complication risks. In this study, we report an “eat-to-power” paradigm by incorporating battery noodles (B-noodles) into daily diet. After ingestion, B-noodles magnetically target designated devices, maintain a reliable connection, and supply power stably under gastrointestinal rigors. A single B-noodle provides >11 milliwatt- hours per day—up to 18 times the clinical requirements—within miniaturized dimensions, then detaches and degrades after depletion. This relay-style approach decouples device lifetime from dimensions confined by single implantation, promising to reduce system volume by up to 90%, and enables transgastrointestinal implantation. It supports effective therapy across six gastrointestinal scenarios and gastrointestinal-adjacent vital organs, holding promise for an incision-free, sustainable power supply paradigm for next-generation devices.",
+      "url": "https://doi.org/10.1126/science.aec8672",
+      "pdf_url": "",
+      "doi": "10.1126/science.aec8672",
+      "journal": "Science",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 42.0,
+      "raw": {
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "volume": "394",
+        "issue": "6830",
+        "page": null,
+        "reference_count": 99,
+        "resource_url": "https://www.science.org/doi/10.1126/science.aec8672"
+      }
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11418-2",
+      "source": "nature",
+      "title": "Cohesion establishment by CTCF and MCM3",
+      "authors": [
+        "Roel Oldenkamp",
+        "Amrita Patel",
+        "Xander Deen",
+        "James W. D. King",
+        "Rebecca J. Harris",
+        "Roy Straver",
+        "Isobel G. Johns",
+        "Shelagh Boyle",
+        "Klaudia Majszczyk",
+        "Marjon S. van Ruiten",
+        "Gajanan Patil",
+        "Anoek Friskes",
+        "René H. Medema",
+        "Wendy A. Bickmore",
+        "Jeroen de Ridder",
+        "Judith H. I. Haarhuis",
+        "Matthias Merkenschlager",
+        "Daniel Panne",
+        "Benjamin D. Rowland"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "abstract": "Abstract Cohesin builds DNA loops to shape the interphase genome, and holds the sister chromatids together to ensure genomic stability 1–3 . Here we show that CTCF, an architectural protein that controls looping cohesin, has a role in the establishment of sister chromatid cohesion. CTCF shares this non-canonical activity with the replicative helicase subunit MCM3. A crystal structure shows that MCM3 uses a similar YxF motif as CTCF to bind a conserved surface formed by the SA2 and SCC1 subunits of cohesin. Both proteins deploy their YxF motifs to promote cohesion establishment by competitively inhibiting the release factor WAPL. CTCF hereby ensures the alignment of ‘sister topologically associating domains’ along chromosome arms. MCM3 controls close-range sister alignment and protects cohesion at challenged replication forks. Both factors thus enable cohesin to keep identical sister sequences in proximity, with implications for high-fidelity DNA repair. CTCF and MCM3 act in distinct cohesion establishment pathways and differentially control genome topology. CTCF and MCM3 therefore act as critical determinants that instruct cohesin to exert its vital roles in genome biology.",
+      "url": "https://doi.org/10.1038/s41586-026-11418-2",
+      "pdf_url": "",
+      "doi": "10.1038/s41586-026-11418-2",
+      "journal": "Nature",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 40.0,
+      "raw": {
+        "publisher": "Springer Science and Business Media LLC",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "reference_count": 82,
+        "resource_url": "https://www.nature.com/articles/s41586-026-11418-2"
+      }
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11390-x",
+      "source": "nature",
+      "title": "A paired superficial adenohypophysis is ancestral for jawed vertebrates",
+      "authors": [
+        "Valéria Vaškaninová",
+        "Alan Pradel",
+        "Jake Leyhr",
+        "John G. Maisey",
+        "Albert F. Damaška",
+        "Grace I. Ridder",
+        "You-an Zhu",
+        "Jing Lu",
+        "Gavin C. Young",
+        "Min Zhu",
+        "Per E. Ahlberg"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "abstract": "Abstract The cranial placodes, a key evolutionary innovation of vertebrates, give rise to important components of the sensory organs and the central nervous system. The most anterior is the midline-positioned adenohypophysial placode 1,2 , which generates a part of the pituitary (hypophysis)—the principal hormonal control organ of vertebrates. Although it is widely accepted that the adenohypophysial placode is unpaired 3 and that the entire adult hypophysis of jawed vertebrates (gnathostomes) is an internal structure housed in a cavity in the braincase 4 , we challenge this view. Here, in a comparative study of hypophysial cavities in early fossil gnathostomes and a living holocephalan, we show that paired lobes located on the palatal surface of the braincase constitute the primitive condition of the gnathostome adenohypophysis. The transition from a paired external gland into an internal, fused median structure occurred independently and on several occasions during jawed-vertebrate evolution. The palatal adenohypophysial lobe of holocephalans 5 , which is fused in the midline but structurally paired, is the sole survivor of the ancestral condition. Our discovery indicates that the adenohypophysial placode, like all other placodes, is paired in origin. The revised evolutionary framework provides a new basis for targeting developmental studies in extant model organisms and may offer crucial anatomical context for understanding the embryonic origins of human pituitary pathologies.",
+      "url": "https://doi.org/10.1038/s41586-026-11390-x",
+      "pdf_url": "",
+      "doi": "10.1038/s41586-026-11390-x",
+      "journal": "Nature",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 40.0,
+      "raw": {
+        "publisher": "Springer Science and Business Media LLC",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "reference_count": 53,
+        "resource_url": "https://www.nature.com/articles/s41586-026-11390-x"
+      }
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11443-1",
+      "source": "nature",
+      "title": "O-Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition",
+      "authors": [
+        "Song-Hua Hu",
+        "Yutong Dai",
+        "Brandon M. Gassaway",
+        "Ji Seul Han",
+        "Hao Li",
+        "Rongya Tao",
+        "Cong-Hui Yao",
+        "Leonardo Scoccia",
+        "Eriene-Heidi Sidhom",
+        "Shelly Kalaora",
+        "Joseph P. Crowley",
+        "Shakchhi Joshi",
+        "Sarah A. Tucker",
+        "Beikl Liu",
+        "Kiran Kurmi",
+        "Ayantu Temesgen",
+        "Zongyu Li",
+        "Joao A. Paulo",
+        "Morris F. White",
+        "Mark N. Namchuk",
+        "Steven P. Gygi",
+        "Marcia C. Haigis"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "abstract": "",
+      "url": "https://doi.org/10.1038/s41586-026-11443-1",
+      "pdf_url": "",
+      "doi": "10.1038/s41586-026-11443-1",
+      "journal": "Nature",
+      "categories": [
+        "journal-article"
+      ],
+      "image_url": "",
+      "keyword_matches": [],
+      "score": 40.0,
+      "raw": {
+        "publisher": "Springer Science and Business Media LLC",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "reference_count": 50,
+        "resource_url": "https://www.nature.com/articles/s41586-026-11443-1"
+      }
+    }
+  ]
+}
